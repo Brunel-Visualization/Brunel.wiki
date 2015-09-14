@@ -27,8 +27,18 @@ Welcome to Brunel!
   <p>State temperatures</p>
 </td>
 <td width="33%">
-  <a href="http://brunel.mybluemix.net/gallery_app/renderer?title=Text+Scatterplot+of+state+info&brunel_src=data%28%27http%3A%2F%2Fwillsfamily.org%2Ffiles%2Fvis%2Fdata%2FUS+States.csv%27%29+text+x%28area%29+y%28population%29+color%28dem_rep%3Ared-blue%29+label%28abbr%29+tooltip%28%23all%29+style%28%27font-size%3A36px%3Bfont-family%3Atimes%27%29&description=Areas+and+Popualtions+for+US+states%2C+colored+by+the+percentage+difference+in+votes+between+democrat+and+republican+in+the+2012+election."><img title="Areas and Popualtions for US states, colored by the percentage difference in votes between democrat and republican in the 2012 election." src="https://raw.github.com/Brunel-Visualization/Brunel/master/etc/src/main/resources/gallery/statestext.png"/></a>
+  <a href="http://brunel.mybluemix.net/gallery_app/renderer?title=Text+Scatterplot+of+state+info&brunel_src=data%28%27http%3A%2F%2Fwillsfamily.org%2Ffiles%2Fvis%2Fdata%2FUS+States.csv%27%29+text+x%28area%29+y%28population%29+color%28dem_rep%3Ared-blue%29+label%28abbr%29+tooltip%28%23all%29+style%28%27font-size%3A36px%3Bfont-family%3Atimes%27%29&description=Areas+and+Populations+for+US+states%2C+colored+by+the+percentage+difference+in+votes+between+democrat+and+republican+in+the+2012+election."><img title="Areas and Populations for US states, colored by the percentage difference in votes between democrat and republican in the 2012 election." src="https://raw.github.com/Brunel-Visualization/Brunel/master/etc/src/main/resources/gallery/statestext.png"/></a>
   <p>Text Scatterplot of state info</p>
 </td>
 </tr>
+<tr>
+<td width="33%">
+  <a href="http://brunel.mybluemix.net/gallery_app/renderer?title=Airline+delays&brunel_src=data%28%27http%3A%2F%2Fwillsfamily.org%2Ffiles%2Fvis%2Fdata%2FAirlineDelays.csv%27%29+text+x%28month%29+y%28day%29+color%28count%3Ared%29+size%28count%3A200%29+label%28month%2C+%27%2F%27%2C+day%29+top%28result%3A1%29+sum%28count%29+axes%28none%29&description=Data+from+an+ASA+competition+showing+a+summary+of+which+days+are+the+worst+to+travel+on.+Note+that+the+time+period+9%2F11+-+9%2F15+are+outliers+due+to+the+impact+of+cancellations+in+2001."><img title="Data from an ASA competition showing a summary of which days are the worst to travel on. Note that the time period 9/11 - 9/15 are outliers due to the impact of cancellations in 2001." src="https://raw.github.com/Brunel-Visualization/Brunel/master/etc/src/main/resources/gallery/airlinesDelay.png"/></a>
+  <p>Airline delays</p>
+</td>
+<td width="33%">
+  <a href="http://brunel.mybluemix.net/gallery_app/renderer?title=Airline+Overview&brunel_src=data%28%27http%3A%2F%2Fwillsfamily.org%2Ffiles%2Fvis%2Fdata%2FAirlineDelays.csv%27%29+area+x%28month%29+y%28Count%29+stack+color%28result%29+percent%28Count%29&description=Data+from+an+ASA+competition+showing+a+summary+of+which+days+are+the+worst+to+travel+on.+This+chart+shows+what+happens+on+a+per-month+basis"><img title="Data from an ASA competition showing a summary of which days are the worst to travel on. This chart shows what happens on a per-month basis" src="https://raw.github.com/Brunel-Visualization/Brunel/master/etc/src/main/resources/gallery/airlinesDelay2.png"/></a>
+  <p>Airline Overview</p>
+</td>
+</row>
 </table>
