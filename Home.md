@@ -57,5 +57,23 @@ Click on any visualization of interest below to open up the online viewer and ed
   <a href="http://brunel.mybluemix.net/gallery_app/renderer?title=Airline+Overview&brunel_src=data%28%27http%3A%2F%2Fwillsfamily.org%2Ffiles%2Fvis%2Fdata%2FAirlineDelays.csv%27%29+area+x%28month%29+y%28Count%29+stack+color%28result%29+percent%28Count%29&description=Data+from+an+ASA+competition+showing+a+summary+of+which+days+are+the+worst+to+travel+on.+This+chart+shows+what+happens+on+a+per-month+basis"><img title="Data from an ASA competition showing a summary of which days are the worst to travel on. This chart shows what happens on a per-month basis" src="https://raw.github.com/Brunel-Visualization/Brunel/master/etc/src/main/resources/gallery/airlinesDelay2.png"/></a>
   <p>Airline Overview</p>
 </td>
-</row>
+<td width="33%">
+  <a href="http://brunel.mybluemix.net/gallery_app/renderer?title=Whiskey+Categories+and+Countries+%5B1%5D&brunel_src=data%28%27http%3A%2F%2Fwillsfamily.org%2Ffiles%2Fvis%2Fdata%2Fwhiskey.csv%27%29+x%28country%29+y%28category%29+color%28country%29+size%28%23count%29+sort%28%23count%29+label%28category%29+tooltip%28%23all%29&description=Whiskey+data+as+a+simple+chart"><img title="Whiskey data as a simple chart" src="https://raw.github.com/Brunel-Visualization/Brunel/master/etc/src/main/resources/gallery/whiskey1.png"/></a>
+  <p>Whiskey Categories and Countries [1]</p>
+</td>
+</tr>
+<tr>
+<td width="33%">
+  <a href="http://brunel.mybluemix.net/gallery_app/renderer?title=Whiskey+Categories+and+Countries+%5B2%5D&brunel_src=data%28%27http%3A%2F%2Fwillsfamily.org%2Ffiles%2Fvis%2Fdata%2Fwhiskey.csv%27%29+chord+x%28country%29+y%28category%29+color%28country%29+size%28%23count%29+sort%28%23count%29+label%28category%29+tooltip%28%23all%29&description=Adding+%27chord%27+to+brunel+--+no+other+changes+needed+to+make+this+a+chord+diagram"><img title="Adding 'chord' to brunel -- no other changes needed to make this a chord diagram" src="https://raw.github.com/Brunel-Visualization/Brunel/master/etc/src/main/resources/gallery/whiskey2.png"/></a>
+  <p>Whiskey Categories and Countries [2]</p>
+</td>
+<td width="33%">
+  <a href="http://brunel.mybluemix.net/gallery_app/renderer?title=Whiskey+Categories+and+Countries+%5B3%5D&brunel_src=data%28%27http%3A%2F%2Fwillsfamily.org%2Ffiles%2Fvis%2Fdata%2Fwhiskey.csv%27%29+treemap+x%28country%29+y%28category%29+color%28country%29+size%28%23count%29+sort%28%23count%29+label%28category%29+tooltip%28%23all%29&description=Adding+%27treemap%27+to+brunel+--+no+other+changes+needed+to+make+this+a+treemap+diagram"><img title="Adding 'treemap' to brunel -- no other changes needed to make this a treemap diagram" src="https://raw.github.com/Brunel-Visualization/Brunel/master/etc/src/main/resources/gallery/whiskey3.png"/></a>
+  <p>Whiskey Categories and Countries [3]</p>
+</td>
+<td width="33%">
+  <a href="http://brunel.mybluemix.net/gallery_app/renderer?title=Whiskey+Categories+and+Countries+%5B4%5D&brunel_src=data%28%27http%3A%2F%2Fwillsfamily.org%2Ffiles%2Fvis%2Fdata%2Fwhiskey.csv%27%29+bubble+x%28country%29+y%28category%29+color%28country%29+size%28%23count%29+sort%28%23count%29+label%28category%29+tooltip%28%23all%29&description=Adding+%27bubble%27+to+brunel+--+no+other+changes+needed+to+make+this+a+bubble+diagram"><img title="Adding 'bubble' to brunel -- no other changes needed to make this a bubble diagram" src="https://raw.github.com/Brunel-Visualization/Brunel/master/etc/src/main/resources/gallery/whiskey4.png"/></a>
+  <p>Whiskey Categories and Countries [4]</p>
+</td>
+</tr>
 </table>
