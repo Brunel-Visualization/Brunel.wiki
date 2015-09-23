@@ -1,5 +1,5 @@
 # Brunel Visualization Cookbook
-Sometimes you just need a chart.  Below is a list of common charts including the Brunel syntax to produce them.  Click on the chart name to see a live graph and then substitute your own data.  For more details, read the the interactive [language tutorial] (http://brunel.jupyter.ninja:9080/brunel-service/docs/).
+Sometimes you just need a chart.  Below is a list of common charts including the Brunel syntax to produce them.  Click on the chart name to see a live graph and then substitute your own data.  For more details, read the the interactive [language tutorial] (http://brunel.mybluemix.net/docs/).
 
 ***
 ### Basic Charts
