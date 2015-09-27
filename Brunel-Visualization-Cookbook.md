@@ -31,9 +31,9 @@ Sometimes you just need a chart.  Below is a list of common charts including the
 
 `data('sample:AirlineDelays.csv') x(Month) y(Late) sum(Late) line`
 
-**[Series Lines](http://brunel.mybluemix.net/gallery_app/renderer?title=Series+Lines&brunel_src=data%28%27sample%3ABigTenWins.csv%27%29+x%28Year%29+y%28Points_Scored%2C+Points_Allowed%29+color%28%23series%29+line+sum%28Points_Scored%2C+Points_Allowed%29&description=Big+Ten+teams+total+points+scored+vs.+allowed+for+each+season+since+1950&width=600&height=400&control_height=0)** Big Ten teams total points scored vs. allowed for each season since 1950
+**[Series Lines](http://brunel.mybluemix.net/gallery_app/renderer?title=Series+Lines&brunel_src=data%28%27sample%3AUnemployment.csv%27%29+x%28%23row%29+y%28Women%2C+Men%29+color%28%23series%29+line&description=Unemployment+Rates+2005-2015+Men%2FWomen+over+20+yrs+of+age&width=600&height=400&control_height=0)** Unemployment Rates 2005-2015 Men/Women over 20 yrs of age
 
-`data('sample:BigTenWins.csv') x(Year) y(Points_Scored, Points_Allowed) color(#series) line sum(Points_Scored, Points_Allowed)`
+`data('sample:Unemployment.csv') x(#row) y(Women, Men) color(#series) line`
 
 **[Area Plot](http://brunel.mybluemix.net/gallery_app/renderer?title=Area+Plot&brunel_src=data%28%27sample%3AAirlineDelays.csv%27%29+x%28Month%29+y%28Count%29+sum%28Count%29+area&description=Total+number+of+flights+per+month&width=600&height=400&control_height=0)** Total number of flights per month
 
@@ -49,9 +49,9 @@ Sometimes you just need a chart.  Below is a list of common charts including the
 
 `data('sample:US States.csv') point x(Summer) y(Winter) + data('sample:US States.csv') line x(Summer) y(Winter) fit(Winter)`
 
-**[Rectangular Binned Scatterplot](http://brunel.mybluemix.net/gallery_app/renderer?title=Rectangular+Binned+Scatterplot&brunel_src=data%28%27sample%3AConferences.csv%27%29+point+x%28Home_Score%29+y%28Visitor_Score%29+bin%28Home_Score%2C+Visitor_Score%29+opacity%28%23count%29&description=Distribution+of+home+vs.+visitor+scores+for+NCAA+Div+1-A+football+games+since+1978&width=400&height=400&control_height=0)** Distribution of home vs. visitor scores for NCAA Div 1-A football games since 1978
+**[Rectangular Binned Scatterplot](http://brunel.mybluemix.net/gallery_app/renderer?title=Rectangular+Binned+Scatterplot&brunel_src=data%28%27sample%3Awhiskey.csv%27%29+point+x%28Rating%29+y%28Age%29+bin%28Rating%2CAge%29+opacity%28%23count%29&description=Distribution+of+whiskey+ratings+vs.+age&width=400&height=400&control_height=0)** Distribution of whiskey ratings vs. age
 
-`data('sample:Conferences.csv') point x(Home_Score) y(Visitor_Score) bin(Home_Score, Visitor_Score) opacity(#count)`
+`data('sample:whiskey.csv') point x(Rating) y(Age) bin(Rating,Age) opacity(#count)`
 
 **[Smooth Line](http://brunel.mybluemix.net/gallery_app/renderer?title=Smooth+Line&brunel_src=data%28%27sample%3Awhiskey.csv%27%29+line+x%28Rating%29+y%28Price%29+smooth%28Price%29+%2B+data%28%27sample%3Awhiskey.csv%27%29+point+x%28Rating%29+y%28Price%29&description=Whisky+ratings+vs.+price+with+smoothed+fit+line&width=600&height=400&control_height=0)** Whisky ratings vs. price with smoothed fit line
 
@@ -75,21 +75,21 @@ Sometimes you just need a chart.  Below is a list of common charts including the
 
 `data('sample:BGG Top 2000 Games.csv') x(Categories) y(Mechanics) color(#count:red) style('symbol:rect; size:100%; stroke:none') sort(#count)`
 
-**[Spark Line](http://brunel.mybluemix.net/gallery_app/renderer?title=Spark+Line&brunel_src=data%28%27sample%3ABigTenWins.csv%27%29+line+x%28Year%29+y%28Win%29+sum%28Win%29+axes%28none%29&description=All+Big+Ten+Wins+since+1950&width=600&height=200&control_height=0)** All Big Ten Wins since 1950
+**[Spark Line](http://brunel.mybluemix.net/gallery_app/renderer?title=Spark+Line&brunel_src=data%28%27sample%3Acpi.csv%27%29+line+x%28%23row%29+y%28Value%29+axes%28none%29&description=US+Consumer+Price+Index+2005-2015&width=600&height=200&control_height=0)** US Consumer Price Index 2005-2015
 
-`data('sample:BigTenWins.csv') line x(Year) y(Win) sum(Win) axes(none)`
+`data('sample:cpi.csv') line x(#row) y(Value) axes(none)`
 
-**[Bubble Chart](http://brunel.mybluemix.net/gallery_app/renderer?title=Bubble+Chart&brunel_src=data%28%27sample%3ABigTenWins.csv%27%29+bubble+x%28Team%29+size%28Win%29+sum%28Win%29+color%28Team%29+label%28Team%29+legends%28none%29&description=Number+of+wins+for+each+Big+Ten+team+since+1950&width=600&height=600&control_height=0)** Number of wins for each Big Ten team since 1950
+**[Bubble Chart](http://brunel.mybluemix.net/gallery_app/renderer?title=Bubble+Chart&brunel_src=data%28%27sample%3ABGG+Top+2000+Games.csv%27%29+bubble+x%28Categories%29+color%28Categories%29+size%28PlayingTime%29+label%28Categories%29+sum%28PlayingTime%29+legends%28none%29&description=Game+playing+time+totals+per+game+category&width=600&height=600&control_height=0)** Game playing time totals per game category
 
-`data('sample:BigTenWins.csv') bubble x(Team) size(Win) sum(Win) color(Team) label(Team) legends(none)`
+`data('sample:BGG Top 2000 Games.csv') bubble x(Categories) color(Categories) size(PlayingTime) label(Categories) sum(PlayingTime) legends(none)`
 
-**[Tag Cloud](http://brunel.mybluemix.net/gallery_app/renderer?title=Tag+Cloud&brunel_src=data%28%27sample%3ABigTenWins.csv%27%29+cloud+label%28Team%29+size%28Win%29+sum%28Win%29+color%28Division%29&description=Big+Ten+team+names+sized+by+number+of+wins&width=600&height=600&control_height=0)** Big Ten team names sized by number of wins
+**[Tag Cloud](http://brunel.mybluemix.net/gallery_app/renderer?title=Tag+Cloud&brunel_src=data%28%27sample%3AUS+States.csv%27%29+cloud+color%28Region%29+size%28Rain%29+label%28Region%29+mean%28Rain%29+legends%28none%29&description=US+Regions+sized+by+average+rainfall&width=600&height=600&control_height=0)** US Regions sized by average rainfall
 
-`data('sample:BigTenWins.csv') cloud label(Team) size(Win) sum(Win) color(Division)`
+`data('sample:US States.csv') cloud color(Region) size(Rain) label(Region) mean(Rain) legends(none)`
 
-**[Treemap](http://brunel.mybluemix.net/gallery_app/renderer?title=Treemap&brunel_src=data%28%27sample%3ABigTenWins.csv%27%29+treemap+x%28Division%2C+Team%29+label%28%27Scored%3A+%27%2CPoints_Scored%29+size%28Points_Scored%29+color%28Points_Allowed%3Acontinuous%29+mean%28Points_Scored%2C+Points_Allowed%29&description=Big+Ten+average+points+scored%2C+colored+by+average+points+allowed+%28per+year%29&width=800&height=600&control_height=0)** Big Ten average points scored, colored by average points allowed (per year)
+**[Treemap](http://brunel.mybluemix.net/gallery_app/renderer?title=Treemap&brunel_src=data%28%27sample%3ABGG+Top+2000+Games.csv%27%29+treemap+x%28Language%2C+Categories%29+color%28PlayerAge%3Acontinuous%29+size%28Rating%29+label%28%22Rating%3A+%22%2C+Rating%29+mean%28PlayerAge%2C+Rating%29&description=Game+category+within+median+%27language+used%27+sized+by+average+game+rating+and+colored+by+average+player+age.&width=800&height=600&control_height=0)** Game category within median 'language used' sized by average game rating and colored by average player age.
 
-`data('sample:BigTenWins.csv') treemap x(Division, Team) label('Scored: ',Points_Scored) size(Points_Scored) color(Points_Allowed:continuous) mean(Points_Scored, Points_Allowed)`
+`data('sample:BGG Top 2000 Games.csv') treemap x(Language, Categories) color(PlayerAge:continuous) size(Rating) label("Rating: ", Rating) mean(PlayerAge, Rating)`
 
 **[Chord Chart](http://brunel.mybluemix.net/gallery_app/renderer?title=Chord+Chart&brunel_src=data%28%27sample%3Awhiskey.csv%27%29+chord+x%28Country%29+y%28Category%29+color%28%23count%29+tooltip%28%23all%29&description=Category+of+whiskey+produced+by+each+country&width=600&height=600&control_height=0)** Category of whiskey produced by each country
 
@@ -98,5 +98,8 @@ Sometimes you just need a chart.  Below is a list of common charts including the
 **[Filtered Bar Chart](http://brunel.mybluemix.net/gallery_app/renderer?title=Filtered+Bar+Chart&brunel_src=data%28%27sample%3Awhiskey.csv%27%29+x%28Category%29+y%28Price%3Alinear%29+mean%28Price%29+bar+filter%28Age%2C+ABV%29&description=Average+whiskey+price+per+category+filtered+by+age+and+alcohol+content&width=600&height=600&control_height=100)** Average whiskey price per category filtered by age and alcohol content
 
 `data('sample:whiskey.csv') x(Category) y(Price:linear) mean(Price) bar filter(Age, ABV)`
+
+
+
 
 
