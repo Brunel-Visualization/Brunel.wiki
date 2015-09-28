@@ -14,6 +14,7 @@ Brunel was created by [Graham Wills](mailto:gwills@us.ibm.com) and [Dan Rope](ma
 * Download the [latest build](https://github.com/Brunel-Visualization/Brunel/releases)
 * Visit the [Github Home](https://github.com/Brunel-Visualization/Brunel)
 * Request [features or raise issues] (https://github.com/Brunel-Visualization/Brunel/issues)
+* Sample ["Hello World" App](https://github.com/Brunel-Visualization/Brunel/blob/master/etc/src/main/java/org/brunel/app/SampleApp.java)
 
 
 ## Samples
