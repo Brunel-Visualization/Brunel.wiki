@@ -12,7 +12,7 @@
 
 For Jupyter notebook integrations, Brunel Visualization supplies a REST API interprets the Brunel Visualization 
 language and generates the required Javascript to display the visualization in a web browser.  Any app server that 
-supports JAX-RS should work. Simply deploy the brunel `.war` file. Both [Apache TomEE w/JAX-RS (http://tomee.apache.org/apache-tomee.html) and [IBM Liberty](https://developer.ibm.com/wasdev/downloads/) are known to work. Instructions for setting up Brunel Visualization using TomEE are below. We are working on improving and generalizing this.
+supports JAX-RS should work. Simply deploy the brunel `.war` file. Both [Apache TomEE w/JAX-RS] (http://tomee.apache.org/apache-tomee.html) and [IBM Liberty](https://developer.ibm.com/wasdev/downloads/) are known to work. Instructions for setting up Brunel Visualization using TomEE are below. We are working on improving and generalizing this.
 
 For direct Java integrations, see:  `SampleApp` for creating D3 output, `ControlWriter` for adding interactive controls and `WebDisplay` as an example using these. `BrunelService` also contains a usage example.
 
