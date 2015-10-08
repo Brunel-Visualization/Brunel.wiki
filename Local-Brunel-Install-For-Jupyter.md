@@ -1,5 +1,7 @@
 We are working on improving local installs, but if you would like to try Brunel from your local Jupyter installation, here is one way to do this (Note, this has not been tried on Jupyter 4.x):
 
+Note: Java must also be installed on the machine.
+
 1.  Download and unzip [Apache TomEE with JAX-RS](http://tomee.apache.org/downloads.html)
 2.  Download and unzip both the Brunel source code and the Brunel distribution (brunel-all) from the [latest release](https://github.com/Brunel-Visualization/Brunel/releases)
 3.  Find the brunel `.war` file located in the `/java` subdirectory within `brunel-all`
