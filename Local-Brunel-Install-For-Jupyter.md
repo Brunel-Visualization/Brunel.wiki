@@ -21,3 +21,13 @@ import brunel as brunel
 %brunel [...brunel syntax...]
 
 ```
+
+###R Notebooks
+
+To use R notebooks, first follow the steps above, then set the following environment variable on your system before starting IPython:
+
+```
+BRUNEL_SERVER = http://localhost:8080/BrunelServices
+```
+
+Then, follow the Brunel [Setup for Usage instructions for R](https://github.com/Brunel-Visualization/Brunel/tree/master/R).
