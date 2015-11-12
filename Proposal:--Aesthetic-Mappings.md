@@ -135,7 +135,7 @@ The general syntax for an aesthetic is `aesthetic(field)`, which will set everyt
  * A named output space (like a name color scale, e.g. `diverging`)
  * A literal value (like a color name or size, e.g `red`, `#ff00ff`, `100`)
  * A percentage (for size, e.g  `200%`)
- * A list of values surrounded by [] (e.g. `[red,white,green]`, or `[10%,100%,1000%]`)
+ * A list of values surrounded by square brackets (e.g. `[red,white,green]`, or `[10%,100%,1000%]`)
  * As syntactic sugar for the above, we allow `-` to be used a separator , e.g. `red-white-green`
 
 When a single value is provided, it typically has the meaning that the scale will run from a defined low value up to that high value. When two or more values are provided, those are fixed points used for interpolation. For categorical fields, these are instead used as a cycle.
