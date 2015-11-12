@@ -125,3 +125,17 @@ Where the optional `input_domain` provides explicit data domains overriding what
 `color (cities: "Miami", "Chicago" -> Orange, Red)` 
 
 `size (troops: 0-100 -> 10% - 150%)` 
+
+## Version 0.8 Plan
+
+For 0.8 we will not try and consider the input domain (the data we map from) and will let that be determined automatically. We will support only syntax for the output space.
+
+The general syntax for an aesthetic is `aesthetic(field)`, which will set everything up automatically. The syntax for an output domain is `aesthetic(field:result)` where `result` is the output domain we will use. This output can have the following forms:
+
+ * A named output space (like a name color scale, e.g. `diverging`)
+ * A literal value (like a color name or size, e.g `red`, `#ff00ff`, `100`)
+ * A percentage (for size, e.g  `200%`)
+ * A list of values (e.g. `red,white,green`, or `10%,100%,1000%`)
+ * As syntactic sugar for the above, we allow `-` to be used a separator instead of ','
+
+When a single value is provided, it typically has the meaning that the scale will run from a defined low value up to that high value. When two or more values are provided, those are fixed points used for interpolation. For categorical fields, these are instead used as a cycle.
