@@ -11,6 +11,10 @@ Sometimes you just need a chart.  Below is a list of common charts including the
 
 `data('sample:US States.csv') bar x(Region) y(Rain) mean(Rain) sort(Rain)`
 
+**[Clustered Bar Chart](http://brunel.mybluemix.net/gallery_app/renderer?title=Clustered+Bar+Chart&brunel_src=data%28%27sample%3AUS+States.csv%27%29+bar+x%28Region%2C+Presidential_Choice%29+y%28%23count%29+color%28Presidential_Choice%29&description=Counts+of+presidential+choices+of+states+within+region.&width=600&height=400&control_height=0)** Counts of presidential choices of states within region.
+
+`data('sample:US States.csv') bar x(Region, Presidential_Choice) y(#count) color(Presidential_Choice)`
+
 **[Horizontal Bars](http://brunel.mybluemix.net/gallery_app/renderer?title=Horizontal+Bars&brunel_src=data%28%27sample%3AUS+States.csv%27%29+bar+x%28Region%29+y%28Rain%29+mean%28Rain%29+sort%28Rain%29+transpose&description=Average+rainfall+bars+shown+horizontally&width=600&height=400&control_height=0)** Average rainfall bars shown horizontally
 
 `data('sample:US States.csv') bar x(Region) y(Rain) mean(Rain) sort(Rain) transpose`
@@ -99,6 +103,31 @@ Sometimes you just need a chart.  Below is a list of common charts including the
 
 `data('sample:whiskey.csv') x(Category) y(Price:linear) mean(Price) bar filter(Age, ABV)`
 
+***
+### Maps and Networks
+**[Map of the USA](http://brunel.mybluemix.net/gallery_app/renderer?title=Map+of+the+USA&brunel_src=data%28%27sample%3AUS+States.csv%27%29+map+key%28state%29+label%28state%29&description=USA+by+states%2C+labeled&width=600&height=400&control_height=0)** USA by states, labeled
+
+`data('sample:US States.csv') map key(state) label(state)`
+
+**[Rainfall over the United States](http://brunel.mybluemix.net/gallery_app/renderer?title=Rainfall+over+the+United+States&brunel_src=data%28%27sample%3AUS+States.csv%27%29+map+color%28rain%3A%5Breds%2C+blues%5D%29+key%28state%29+label%28state%29&description=Choropleth+map+of+the+USA%2C+showing+average+annual+rainfall&width=600&height=400&control_height=0)** Choropleth map of the USA, showing average annual rainfall
+
+`data('sample:US States.csv') map color(rain:[reds, blues]) key(state) label(state)`
+
+**[Multiple Attributes of States](http://brunel.mybluemix.net/gallery_app/renderer?title=Multiple+Attributes+of+States&brunel_src=data%28%27sample%3AUS+States.csv%27%29+map+color%28population%3Agreens%29+key%28state%29+%2B+point+map+color%28date%3A%5Bblack%5D%29+size%28winter%3A400%25%29+key%28state%29&description=Regions+show+population+by+shadings%3B+points+show+winter+mean+temp+by+size+and+date+of+statehood+by+color&width=600&height=400&control_height=0)** Regions show population by shadings; points show winter mean temp by size and date of statehood by color
+
+`data('sample:US States.csv') map color(population:greens) key(state) + point map color(date:[black]) size(winter:400%) key(state)`
+
+**[Minard's Map of Napoleon's march on Russia](http://brunel.mybluemix.net/gallery_app/renderer?title=Minard%27s+Map+of+Napoleon%27s+march+on+Russia&brunel_src=data%28%27sample%3Aminard-troops.csv%27%29+map%28%27russia%27%2C+%27belarus%27%2C+%27lithuania%27%29+%2B+path+x%28long%29+y%28lat%29+color%28direction%29+size%28survivors%3A400%25%29+split%28group%29+legends%28none%29+%2B+map%28labels%29&description=The+width+of+the+path+is+proportional+to+the+size+of+the+army%3B+city+names+are+modern&width=700&height=300&control_height=0)** The width of the path is proportional to the size of the army; city names are modern
+
+`data('sample:minard-troops.csv') map('russia', 'belarus', 'lithuania') + path x(long) y(lat) color(direction) size(survivors:400%) split(group) legends(none) + map(labels)`
+
+**[Europe, highlighting France](http://brunel.mybluemix.net/gallery_app/renderer?title=Europe%2C+highlighting+France&brunel_src=map%28%27Europe%27%2C+%27France%27%29&description=A+background+map+with+no+data%2C+just+geography&width=600&height=600&control_height=0)** A background map with no data, just geography
+
+`map('Europe', 'France')`
+
+**[The Sierpinski Gasket](http://brunel.mybluemix.net/gallery_app/renderer?title=The+Sierpinski+Gasket&brunel_src=data%28%27sample%3Asierpinski.csv%27%29+edge+key%28a%2C+b%29+%2B+network+y%28a%2C+b%29+color%28%23values%29+label%28%23values%29+legends%28none%29&description=Layout+of+the+Sierpinski+data+--+a+purely+abstract+network&width=600&height=600&control_height=0)** Layout of the Sierpinski data -- a purely abstract network
+
+`data('sample:sierpinski.csv') edge key(a, b) + network y(a, b) color(#values) label(#values) legends(none)`
 
 
 
