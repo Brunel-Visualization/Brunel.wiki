@@ -30,7 +30,7 @@ This will build all Java (including the '.war' file), run all tests, create Java
 
 #### The Brunel Server
 
-The Toree and Python Jupyter integrations **do not** require a web server. For the R integration or any non-Java integration, a service is used that provides a REST API that interprets the Brunel Visualization 
+For any non-Java integration, Brunel provides a service with a REST API that interprets the Brunel Visualization 
 language and generates the required Javascript to display the visualization in a web browser.  Any app server that 
 supports JAX-RS should work. Simply deploy the brunel `.war` file. Both [Apache TomEE w/JAX-RS] (http://tomee.apache.org/apache-tomee.html) and [IBM Liberty](https://developer.ibm.com/wasdev/downloads/) are known to work. Instructions for setting up Brunel Visualization using TomEE for a development environment are below. We are working on improving and generalizing this.
 
