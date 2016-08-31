@@ -1,10 +1,4 @@
-### Python 3 Notebooks
-
-See:  https://pypi.python.org/pypi/brunel
-
-###R Notebooks
-
-We are working on improving local installs, but if you would like to try Brunel from your local Jupyter installation, here is one way to do this
+If needed, Brunel can run as a Web Service which exposes a REST API for creating visualizations.
 
 Note: Java (7 or higher) must also be installed on the machine.
 
@@ -15,8 +9,3 @@ Note: Java (7 or higher) must also be installed on the machine.
 4.  Rename this file to `BrunelServices.war`
 5.  Copy `BrunelServices.war` to the `webapps` sub-directory inside of TomEE
 6.  Start TomEE by running `startup` located in the `/bin` directory within TomEE
-7.  Within the brunel source code, navigate to the `python` directory
-8.  Use: `pip install .`  (don't forget the '.')
-9.  Start IPython 
-
-Then, follow the Brunel [Setup for Usage instructions for R](https://github.com/Brunel-Visualization/Brunel/tree/master/R).
