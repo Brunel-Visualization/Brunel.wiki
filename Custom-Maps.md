@@ -24,6 +24,6 @@ This topojson file must then be placed where it can be loaded via http.  If you 
 ## 4. Make your map
 Use the Brunel `map` action and provide the location of the topojson file and the property name separated by `#` as in:
 
-`data('boroughs') map('http://localhost:8889/tree/notebooks/data/burroughs.json#BoroName') x(Borough) color(value) label(Borough)`
+`data('boroughs') map('http://localhost:8889/tree/notebooks/data/buroughs.json#BoroName') x(Borough) color(value) label(Borough)`
 
 In the data, there is a field named "Borough" whose values exactly match the contents of the feature property "BoroName" from the original GeoJSON file.  Also, the above URL location was used from a locally running Jupyter notebook (if that's helpful!)
