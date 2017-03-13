@@ -19,7 +19,7 @@ full:  `-q 1e9`
 Next, you will need to find the name of the geographic feature that is expected to match the values in your data.  Look for the `properties` object that is within `geometries` and find the property name whose value will match record values in your data.  Here it is "BoroName" which has values such as "Queens".
 
 ## 3. Place the topojson file in a visible location
-This topojson file must then be placed where it can be loaded via http.  If you are using a Jupyter notebook, then the tree folder containing your notebooks will work.
+This topojson file must then be placed where it can be loaded via http.  If you are using a Jupyter notebook, then the tree folder containing your notebooks will work.  Note, the topojson file is used both by Brunel Java code and Javascript.  As such, it needs to be visible from wherever the Java is executing as well as the web browser.
 
 ## 4. Make your map
 Use the Brunel `map` action and provide the location of the topojson file and the property name separated by `#` as in:
